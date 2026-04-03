@@ -1,3 +1,4 @@
+This is the complete explantion
 # 🚀 EKS + ArgoCD Deployment using Terraform
 
 This project provisions a complete **AWS EKS (Elastic Kubernetes Service)** cluster along with **ArgoCD (GitOps tool)** using a modular Terraform architecture.
